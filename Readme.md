@@ -19,15 +19,20 @@ This repository contains multiple .NET applications demonstrating various progra
 
 ## Projects
 
-The following table lists all projects in the solution, ordered by complexity:
+📋 **See [INDEX.md](INDEX.md) for status, progress and the full roadmap.** Each lab folder has its own `README.md` (concept, core APIs, how to run, things to try). New labs start from [docs/EXERCISE_TEMPLATE.md](docs/EXERCISE_TEMPLATE.md).
 
 | SNo | Project Name | Description |
 |--------------|-------------|-------------|
-| 1 | SimpleThreadsExample | Introduces basic thread creation and management in C#. |
-| 2 | SimulateWorkReductionWithThreads | Demonstrates work distribution across multiple threads to reduce overall processing time. |
-| 3 | ProducerConsumerSimulation | Implements the classic producer-consumer problem, showcasing thread synchronization and communication. |
-| 4 | BoundedBlockingQueue | Implements a thread-safe queue with a fixed capacity, demonstrating advanced synchronization techniques. |
-| 5 | ConnectionPoolWithBoundedQueue | Illustrates a connection pool implementation using a bounded queue, demonstrating resource management in concurrent environments. |
+| 1 | [01-SimpleThreadsExample](01-SimpleThreadsExample/README.md) | Introduces basic thread creation and management in C#. |
+| 2 | [02-SimulateWorkReductionWithThreads](02-SimulateWorkReductionWithThreads/README.md) | Demonstrates work distribution across multiple threads to reduce overall processing time. |
+| 3 | [03-ProducerConsumerSimulation](03-ProducerConsumerSimulation/README.md) | Implements the classic producer-consumer problem, showcasing thread synchronization and communication. |
+| 4 | [04-BoundedBlockingQueue](04-BoundedBlockingQueue/README.md) | Implements a thread-safe queue with a fixed capacity, demonstrating advanced synchronization techniques. |
+| 5 | [05-ConnectionPoolWithBoundedQueue](05-ConnectionPoolWithBoundedQueue/README.md) | Illustrates a connection pool implementation using a bounded queue, demonstrating resource management in concurrent environments. |
+| 6 | [06-ServerSentEventDemo](06-ServerSentEventDemo/README.md) | Streams Server-Sent Events from an async `HttpListener` server, with optional timeout. |
+| 7 | [07-TPL](07-TPL/README.md) | Task Parallel Library basics and ThreadPool inspection. |
+| 8 | [08-ConfigureAwait](08-ConfigureAwait/README.md) | Explores SynchronizationContext and `ConfigureAwait`. |
+| 9 | [09-ValueTask](09-ValueTask/README.md) | Compares `ValueTask<T>` with `Task<T>` for synchronous fast paths. |
+| 10 | [10-ImmutableCollections](10-ImmutableCollections/README.md) | Uses immutable collections for thread-safe undo stacks. |
 
 ## Getting Started
 
@@ -64,7 +69,7 @@ dotnet run
 For example, to run the SimpleThreadsExample:
 
 ```bash
-cd SimpleThreadsExample
+cd 01-SimpleThreadsExample
 dotnet run
 ```
 
