@@ -5,7 +5,7 @@
 | **Status** | ✅ Done |
 | **Track** | async/await · I/O |
 | **Difficulty** | ⭐⭐ |
-| **Project** | `ServerSentEventDemo/ServerSentEventDemo.csproj` |
+| **Project** | `06-ServerSentEventDemo/ServerSentEventDemo.csproj` |
 | **Prereqs** | async/await basics |
 
 ## 1. Concept
@@ -36,7 +36,7 @@ The program listens on `http://localhost:5000/`. For each client it streams 10 "
 ## 4. How to run
 
 ```bash
-cd ServerSentEventDemo
+cd 06-ServerSentEventDemo
 dotnet run
 ```
 

@@ -5,7 +5,7 @@
 | **Status** | 🟡 In progress |
 | **Track** | Patterns / Resource management |
 | **Difficulty** | ⭐⭐⭐ |
-| **Project** | `ConnectionPoolWithBoundedQueue/ConnectionPoolWithBoundedQueue.csproj` |
+| **Project** | `05-ConnectionPoolWithBoundedQueue/ConnectionPoolWithBoundedQueue.csproj` |
 | **Prereqs** | Labs 03–04 |
 
 ## 1. Concept
@@ -44,7 +44,7 @@ The program offers four modes:
 ## 4. How to run
 
 ```bash
-cd ConnectionPoolWithBoundedQueue
+cd 05-ConnectionPoolWithBoundedQueue
 dotnet run
 ```
 

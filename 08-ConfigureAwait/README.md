@@ -5,7 +5,7 @@
 | **Status** | 🧪 Draft |
 | **Track** | async/await |
 | **Difficulty** | ⭐⭐ |
-| **Project** | `ConfigureAwait/ConfigureAwait.csproj` |
+| **Project** | `08-ConfigureAwait/ConfigureAwait.csproj` |
 | **Prereqs** | Lab 07 |
 
 ## 1. Concept
@@ -38,7 +38,7 @@ The program prints whether a `SynchronizationContext` exists, before and after a
 ## 4. How to run
 
 ```bash
-cd ConfigureAwait
+cd 08-ConfigureAwait
 dotnet run
 ```
 

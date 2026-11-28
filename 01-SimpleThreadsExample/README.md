@@ -5,7 +5,7 @@
 | **Status** | ✅ Done |
 | **Track** | Threads |
 | **Difficulty** | ⭐ |
-| **Project** | `SimpleThreadsExample/ConsoleApp1.csproj` |
+| **Project** | `01-SimpleThreadsExample/ConsoleApp1.csproj` |
 | **Prereqs** | None |
 
 ## 1. Concept
@@ -39,7 +39,7 @@ Docs: [Using threads and threading](https://learn.microsoft.com/dotnet/standard/
 ## 4. How to run
 
 ```bash
-cd SimpleThreadsExample
+cd 01-SimpleThreadsExample
 dotnet run
 ```
 

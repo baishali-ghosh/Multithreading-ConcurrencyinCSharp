@@ -5,7 +5,7 @@
 | **Status** | 🧪 Draft |
 | **Track** | TPL |
 | **Difficulty** | ⭐ |
-| **Project** | `TPL/TPL.csproj` |
+| **Project** | `07-TPL/TPL.csproj` |
 | **Prereqs** | Lab 01 |
 
 ## 1. Concept
@@ -41,7 +41,7 @@ The program runs two tasks: one prints a string and the other "works" for 1 s wh
 ## 4. How to run
 
 ```bash
-cd TPL
+cd 07-TPL
 dotnet run
 ```
 

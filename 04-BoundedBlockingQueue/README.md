@@ -5,7 +5,7 @@
 | **Status** | 🟡 In progress |
 | **Track** | Synchronization |
 | **Difficulty** | ⭐⭐⭐ |
-| **Project** | `BoundedBlockingQueue/BoundedBlockingQueueWithSemaphore.csproj` |
+| **Project** | `04-BoundedBlockingQueue/BoundedBlockingQueueWithSemaphore.csproj` |
 | **Prereqs** | Lab 03 (see the library version first) |
 
 ## 1. Concept
@@ -39,7 +39,7 @@ The program reads LeetCode-style operations and arguments from stdin, creates th
 ## 4. How to run
 
 ```bash
-cd BoundedBlockingQueue
+cd 04-BoundedBlockingQueue
 dotnet run
 ```
 

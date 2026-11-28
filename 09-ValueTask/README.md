@@ -5,7 +5,7 @@
 | **Status** | ✅ Done |
 | **Track** | async/await · Performance |
 | **Difficulty** | ⭐⭐ |
-| **Project** | `ValueTask/ValueTask.csproj` |
+| **Project** | `09-ValueTask/ValueTask.csproj` |
 | **Prereqs** | Lab 07 |
 
 ## 1. Concept
@@ -37,7 +37,7 @@ Docs: [Understanding the Whys, Whats, and Whens of ValueTask](https://devblogs.m
 ## 4. How to run
 
 ```bash
-cd ValueTask
+cd 09-ValueTask
 dotnet run
 ```
 

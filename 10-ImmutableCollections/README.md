@@ -5,7 +5,7 @@
 | **Status** | 🟡 In progress |
 | **Track** | Collections |
 | **Difficulty** | ⭐⭐ |
-| **Project** | `ImmutableCollections/ImmutableCollections.csproj` |
+| **Project** | `10-ImmutableCollections/ImmutableCollections.csproj` |
 | **Prereqs** | Labs 01–02 |
 
 ## 1. Concept
@@ -38,7 +38,7 @@ A "text editor" pushes three strings concurrently, then undoes twice concurrentl
 ## 4. How to run
 
 ```bash
-cd ImmutableCollections
+cd 10-ImmutableCollections
 dotnet run
 ```
 

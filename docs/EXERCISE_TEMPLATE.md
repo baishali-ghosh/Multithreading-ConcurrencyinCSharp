@@ -1,13 +1,13 @@
 # Lab NN — <Exercise Name>
 
-> Copy this file to `<ProjectFolder>/README.md` when starting a new lab, then add a row to [INDEX.md](../INDEX.md).
+> Copy this file to `NN-<LabName>/README.md` when starting a new lab, where `NN` is the lab number (zero-padded, e.g. `18-Channels`), then add a row to [INDEX.md](../INDEX.md).
 
 | | |
 |---|---|
 | **Status** | ⬜ Not started · 🧪 Draft · 🟡 In progress · ✅ Done (pick one) |
 | **Track** | Threads · Synchronization · TPL · async/await · Collections · Patterns · I/O |
 | **Difficulty** | ⭐ / ⭐⭐ / ⭐⭐⭐ |
-| **Project** | `<ProjectFolder>/<Project>.csproj` |
+| **Project** | `NN-<LabName>/<Project>.csproj` |
 | **Prereqs** | Labs that should be done first |
 
 ## 1. Concept
@@ -40,7 +40,7 @@ Short walkthrough of `Program.cs`, the important types/methods, and expected out
 ## 4. How to run
 
 ```bash
-cd <ProjectFolder>
+cd NN-<LabName>
 dotnet run
 ```
 

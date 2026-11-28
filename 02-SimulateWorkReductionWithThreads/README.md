@@ -5,7 +5,7 @@
 | **Status** | ✅ Done |
 | **Track** | TPL / Data parallelism |
 | **Difficulty** | ⭐⭐ |
-| **Project** | `SimulateWorkReductionWithThreads/SimulateWorkReductionWithThreads.csproj` |
+| **Project** | `02-SimulateWorkReductionWithThreads/SimulateWorkReductionWithThreads.csproj` |
 | **Prereqs** | Lab 01 |
 
 ## 1. Concept
@@ -39,7 +39,7 @@ It computes `Σ sin(x)·cos(x)` over 10M points × 100 iterations twice, once in
 ## 4. How to run
 
 ```bash
-cd SimulateWorkReductionWithThreads
+cd 02-SimulateWorkReductionWithThreads
 dotnet run -c Release
 ```
 

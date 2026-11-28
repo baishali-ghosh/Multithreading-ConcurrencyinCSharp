@@ -5,7 +5,7 @@
 | **Status** | ✅ Done |
 | **Track** | Concurrent collections / Patterns |
 | **Difficulty** | ⭐⭐ |
-| **Project** | `ProducerConsumerSimulation/ProducerConsumerSimulation.csproj` |
+| **Project** | `03-ProducerConsumerSimulation/ProducerConsumerSimulation.csproj` |
 | **Prereqs** | Labs 01–02 |
 
 ## 1. Concept
@@ -39,7 +39,7 @@ One producer adds random numbers to a buffer with capacity 5, sleeping 0.5–1.5
 ## 4. How to run
 
 ```bash
-cd ProducerConsumerSimulation
+cd 03-ProducerConsumerSimulation
 dotnet run
 ```
 
